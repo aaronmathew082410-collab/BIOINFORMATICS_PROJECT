@@ -1,0 +1,11 @@
+spots read      : 11,889,291
+reads read      : 23,778,582
+reads written   : 23,778,582
+usage: fastqc [-h] [-v] [--outdir OUTDIR] [-c CONTAMINANTS] [-a ADAPTERS]
+              [-l LIMITS] [-d DIR] [--min_length MIN_LENGTH]
+              [--max_length MAX_LENGTH] [--dup_length DUP_LENGTH]
+              [--memory MEMORY] [-t THREADS] [-q] [--fast5 FAST5] [--phred64]
+              [-j JAVA] [--nogroup] [--png] [--extract] [--delete] [-f FORMAT]
+              [--debug]
+              [files ...]
+fastqc: error: unrecognized arguments: -o
