@@ -1,0 +1,39 @@
+# Raw sequencing & SRA files
+*.sra
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+fastq/
+trimmed/
+
+# Reference genomes, annotations & Salmon indexes (>50-100 MB)
+*.gtf
+*.gff
+*.gff3
+*.fa
+*.fna
+*.fasta
+*.bin
+*.ssi
+*.ssi.mphf
+*.ctab
+*.ectab
+*.refinfo
+ref/*/ncbi_dataset/
+ref/*/salmon_index/
+
+# Alignment & large intermediate outputs
+*.sam
+*.bam
+*.bai
+*.cram
+*.crai
+quant/
+
+# Conda / system / temp files
+.conda/
+__pycache__/
+*.tmp
+*.swp
+.DS_Store
