@@ -1,0 +1,171 @@
+spots read      : 18,178,188
+reads read      : 36,356,376
+reads written   : 36,356,376
+Started analysis of SRR636854_1.fastq
+Approx 5% complete for SRR636854_1.fastq
+Approx 10% complete for SRR636854_1.fastq
+Approx 15% complete for SRR636854_1.fastq
+Approx 20% complete for SRR636854_1.fastq
+Approx 25% complete for SRR636854_1.fastq
+Approx 30% complete for SRR636854_1.fastq
+Approx 35% complete for SRR636854_1.fastq
+Approx 40% complete for SRR636854_1.fastq
+Approx 45% complete for SRR636854_1.fastq
+Approx 50% complete for SRR636854_1.fastq
+Approx 55% complete for SRR636854_1.fastq
+Approx 60% complete for SRR636854_1.fastq
+Approx 65% complete for SRR636854_1.fastq
+Approx 70% complete for SRR636854_1.fastq
+Approx 75% complete for SRR636854_1.fastq
+Approx 80% complete for SRR636854_1.fastq
+Approx 85% complete for SRR636854_1.fastq
+Approx 90% complete for SRR636854_1.fastq
+Approx 95% complete for SRR636854_1.fastq
+Started analysis of SRR636854_2.fastq
+Approx 5% complete for SRR636854_2.fastq
+Approx 10% complete for SRR636854_2.fastq
+Approx 15% complete for SRR636854_2.fastq
+Approx 20% complete for SRR636854_2.fastq
+Approx 25% complete for SRR636854_2.fastq
+Approx 30% complete for SRR636854_2.fastq
+Approx 35% complete for SRR636854_2.fastq
+Approx 40% complete for SRR636854_2.fastq
+Approx 45% complete for SRR636854_2.fastq
+Approx 50% complete for SRR636854_2.fastq
+Approx 55% complete for SRR636854_2.fastq
+Approx 60% complete for SRR636854_2.fastq
+Approx 65% complete for SRR636854_2.fastq
+Approx 70% complete for SRR636854_2.fastq
+Approx 75% complete for SRR636854_2.fastq
+Approx 80% complete for SRR636854_2.fastq
+Approx 85% complete for SRR636854_2.fastq
+Approx 90% complete for SRR636854_2.fastq
+Approx 95% complete for SRR636854_2.fastq
+Detecting adapter sequence for read1...
+CAACCCCACAAGCCTTTGGCACAATGAAGTGGGTAACCTTTATTTCCCTCCTCCTCCTCT
+
+Detecting adapter sequence for read2...
+>FlowCell2
+TTTTTTTTTTCAAGCAGAAGACGGCATACGA
+
+Read1 before filtering:
+total reads: 18178188
+total bases: 927087588
+Q20 bases: 900631078(97.1463%)
+Q30 bases: 868012448(93.6279%)
+Q40 bases: 369727414(39.8805%)
+
+Read2 before filtering:
+total reads: 18178188
+total bases: 927087588
+Q20 bases: 739479845(79.7638%)
+Q30 bases: 684513556(73.8348%)
+Q40 bases: 186128186(20.0767%)
+
+Read1 after filtering:
+total reads: 14082664
+total bases: 717781959
+Q20 bases: 705731193(98.3211%)
+Q30 bases: 685115976(95.449%)
+Q40 bases: 306615074(42.717%)
+
+Read2 after filtering:
+total reads: 14082664
+total bases: 716909132
+Q20 bases: 658705720(91.8813%)
+Q30 bases: 615575938(85.8653%)
+Q40 bases: 179771752(25.0759%)
+
+Filtering result:
+reads passed filter: 28165328
+reads failed due to low quality: 8166740
+reads failed due to too many N: 1494
+reads failed due to too short: 22814
+reads failed due to adapter dimer: 0
+reads with adapter trimmed: 308118
+bases trimmed due to adapters: 3148568
+
+Duplication rate: 8.65152%
+
+Insert size peak (evaluated by paired-end reads): 71
+
+JSON report: /scratch/18108531/tp53_18108531_Ux2tdg/fastp.json
+HTML report: /scratch/18108531/tp53_18108531_Ux2tdg/fastp.html
+
+fastp -i /scratch/18108531/tp53_18108531_Ux2tdg/fastq/SRR636854_1.fastq -I /scratch/18108531/tp53_18108531_Ux2tdg/fastq/SRR636854_2.fastq -o /scratch/18108531/tp53_18108531_Ux2tdg/trimmed/SRR636854_R1.fastq.gz -O /scratch/18108531/tp53_18108531_Ux2tdg/trimmed/SRR636854_R2.fastq.gz --detect_adapter_for_pe --qualified_quality_phred 20 --length_required 30 --thread 4 --html /scratch/18108531/tp53_18108531_Ux2tdg/fastp.html --json /scratch/18108531/tp53_18108531_Ux2tdg/fastp.json 
+fastp v1.4.0, time used: 99 seconds
+Started analysis of SRR636854_R1.fastq.gz
+Approx 5% complete for SRR636854_R1.fastq.gz
+Approx 10% complete for SRR636854_R1.fastq.gz
+Approx 15% complete for SRR636854_R1.fastq.gz
+Approx 20% complete for SRR636854_R1.fastq.gz
+Approx 25% complete for SRR636854_R1.fastq.gz
+Approx 30% complete for SRR636854_R1.fastq.gz
+Approx 35% complete for SRR636854_R1.fastq.gz
+Approx 40% complete for SRR636854_R1.fastq.gz
+Approx 45% complete for SRR636854_R1.fastq.gz
+Approx 50% complete for SRR636854_R1.fastq.gz
+Approx 55% complete for SRR636854_R1.fastq.gz
+Approx 60% complete for SRR636854_R1.fastq.gz
+Approx 65% complete for SRR636854_R1.fastq.gz
+Approx 70% complete for SRR636854_R1.fastq.gz
+Approx 75% complete for SRR636854_R1.fastq.gz
+Approx 80% complete for SRR636854_R1.fastq.gz
+Approx 85% complete for SRR636854_R1.fastq.gz
+Approx 90% complete for SRR636854_R1.fastq.gz
+Approx 95% complete for SRR636854_R1.fastq.gz
+Started analysis of SRR636854_R2.fastq.gz
+Approx 5% complete for SRR636854_R2.fastq.gz
+Approx 10% complete for SRR636854_R2.fastq.gz
+Approx 15% complete for SRR636854_R2.fastq.gz
+Approx 20% complete for SRR636854_R2.fastq.gz
+Approx 25% complete for SRR636854_R2.fastq.gz
+Approx 30% complete for SRR636854_R2.fastq.gz
+Approx 35% complete for SRR636854_R2.fastq.gz
+Approx 40% complete for SRR636854_R2.fastq.gz
+Approx 45% complete for SRR636854_R2.fastq.gz
+Approx 50% complete for SRR636854_R2.fastq.gz
+Approx 55% complete for SRR636854_R2.fastq.gz
+Approx 60% complete for SRR636854_R2.fastq.gz
+Approx 65% complete for SRR636854_R2.fastq.gz
+Approx 70% complete for SRR636854_R2.fastq.gz
+Approx 75% complete for SRR636854_R2.fastq.gz
+Approx 80% complete for SRR636854_R2.fastq.gz
+Approx 85% complete for SRR636854_R2.fastq.gz
+Approx 90% complete for SRR636854_R2.fastq.gz
+Approx 95% complete for SRR636854_R2.fastq.gz
+[2m2026-11-22T07:09:25.613700Z[0m [33m WARN[0m [2msalmon[0m[2m:[0m --validateMappings has no effect (deprecated in salmon too): selective alignment is the default mapping mode; pass --sketch for pseudoalignment.
+[2m2026-11-22T07:09:25.614708Z[0m [33m WARN[0m [2msalmon[0m[2m:[0m tximport (R) and pytximport (Python) are the preferred way to obtain gene-level estimates from salmon output: they offer several ways to aggregate transcript abundances to the gene level, including one that computes an offset accounting for changes in average transcript length between samples. --geneMap may be removed in a future release.
+[2m2026-11-22T07:09:25.653087Z[0m [32m INFO[0m [2msalmon[0m[2m:[0m read 100097 transcript to gene mappings from /project/stuckert/abmathe4/BIOINFORMATICS_PROJECT/ref/cat/transcript_to_gene.tsv
+[2m2026-11-22T07:09:25.655411Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Loading SSHash dictionary from /project/stuckert/abmathe4/BIOINFORMATICS_PROJECT/ref/cat/salmon_index/index.ssi
+[2m2026-11-22T07:09:25.787981Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   k=31, 334754 strings
+[2m2026-11-22T07:09:25.787999Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Loading contig table from /project/stuckert/abmathe4/BIOINFORMATICS_PROJECT/ref/cat/salmon_index/index.ctab
+[2m2026-11-22T07:09:25.800127Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   334754 contigs, 1852411 entries, entry_width=35 bits
+[2m2026-11-22T07:09:25.800149Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Loading reference info from /project/stuckert/abmathe4/BIOINFORMATICS_PROJECT/ref/cat/salmon_index/index.refinfo
+[2m2026-11-22T07:09:25.806826Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   99010 references, max_ref_len=107304
+[2m2026-11-22T07:09:25.806982Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m Loading equivalence class table from /project/stuckert/abmathe4/BIOINFORMATICS_PROJECT/ref/cat/salmon_index/index.ectab
+[2m2026-11-22T07:09:25.812368Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   334754 tiles, 246490 ECs, 1331560 label entries
+[2m2026-11-22T07:09:25.812495Z[0m [32m INFO[0m [2mpiscem_rs::index::reference_index[0m[2m:[0m   ref_shift=18, pos_mask=0x1ffff
+[2m2026-11-22T07:09:26.294952Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"index_load" [3melapsed_s[0m[2m=[0m0.640454805
+[2m2026-11-22T07:09:26.310151Z[0m [32m INFO[0m [2mpiscem_rs::io::calibrate[0m[2m:[0m using the serial decoder: 4 threads for 2 gzip input(s) is below the 50 threads per input needed before parallel decoding adds concurrency the serial path does not already have
+[2m2026-11-22T07:09:26.312136Z[0m [32m INFO[0m [2msalmon_quant::decode[0m[2m:[0m thread execution plan [3mrequested_budget[0m[2m=[0m4 [3meffective_budget[0m[2m=[0m4 [3mmapping_threads[0m[2m=[0m4 [3mdecode_slots[0m[2m=[0m0 [3mparallel_decode[0m[2m=[0mfalse [3mreason[0m[2m=[0mPolicyDeclined
+[2m2026-11-22T07:09:26.312150Z[0m [32m INFO[0m [2msalmon_quant[0m[2m:[0m mapping reads (selective-alignment mode, 4 threads)
+[2m2026-11-22T07:10:01.250914Z[0m [32m INFO[0m [2msalmon_quant[0m[2m:[0m mapped 11744924 / 14082664 fragments (83.40%)
+[2m2026-11-22T07:10:01.250941Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"mapping" [3melapsed_s[0m[2m=[0m34.955994699
+[2m2026-11-22T07:10:01.251364Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"eff_length_collapse" [3melapsed_s[0m[2m=[0m0.000422488
+[2m2026-11-22T07:10:01.874692Z[0m [32m INFO[0m [2msalmon_quant[0m[2m:[0m EM: 11 iterations to seed the bias models
+[2m2026-11-22T07:10:02.440385Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"em_bias" [3melapsed_s[0m[2m=[0m1.189016654
+[2m2026-11-22T07:10:02.440877Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"posterior" [3melapsed_s[0m[2m=[0m0.000495917
+[2m2026-11-22T07:10:02.447040Z[0m [32m INFO[0m [2msalmon_quant[0m[2m:[0m writing results to /scratch/18108531/tp53_18108531_Ux2tdg/quant
+[2m2026-11-22T07:10:02.454447Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"output" [3melapsed_s[0m[2m=[0m0.01356831
+[2m2026-11-22T07:10:02.489557Z[0m [32m INFO[0m [2msalmon[0m[2m:[0m deterministic: mapped 11744924 / 14082664 fragments (83.40%); quantifying from intermediate RAD
+[2m2026-11-22T07:10:02.985778Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m quantifying from RAD (salmon SA), 99010 references
+[2m2026-11-22T07:10:02.985954Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m using fragment-length distribution baked in the RAD header
+[2m2026-11-22T07:10:02.985962Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m library format under `-l A`: IU (baked in RAD header)
+[2m2026-11-22T07:10:09.988891Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m mapped 11744924 / 14082664 fragments from RAD
+[2m2026-11-22T07:10:10.192906Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"rad_read" [3melapsed_s[0m[2m=[0m7.219008877
+[2m2026-11-22T07:12:20.118076Z[0m [32m INFO[0m [2msalmon_align::rad[0m[2m:[0m EM: 8061 connected components, each iterated until it converged (median 50 iterations, most 2307)
+[2m2026-11-22T07:12:20.118517Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"em_bias" [3melapsed_s[0m[2m=[0m129.925613799
+[2m2026-11-22T07:12:20.124896Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"posterior" [3melapsed_s[0m[2m=[0m0.006379782
+[2m2026-11-22T07:12:20.202763Z[0m [32m INFO[0m [2msalmon::timing[0m[2m:[0m phase complete [3mphase[0m[2m=[0m"output" [3melapsed_s[0m[2m=[0m0.077863781
+[2m2026-11-22T07:12:20.248509Z[0m [32m INFO[0m [2msalmon[0m[2m:[0m 14082664 fragments from intermediate RAD, 11744924 quantified (83.40%); 153537 equivalence classes

@@ -1,0 +1,18 @@
+1. Downloading SRR636854 ...
+2026-11-22T07:04:20 prefetch.3.4.1: 1) Resolving 'SRR636854'...
+2026-11-22T07:04:21 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-11-22T07:04:21 prefetch.3.4.1: 1) Downloading 'SRR636854'...
+2026-11-22T07:04:21 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-11-22T07:04:21 prefetch.3.4.1:  Downloading via HTTPS...
+2026-11-22T07:04:56 prefetch.3.4.1:  HTTPS download succeed
+2026-11-22T07:04:59 prefetch.3.4.1:  'SRR636854' is valid: 1289038709 bytes were streamed from 1289030772
+2026-11-22T07:04:59 prefetch.3.4.1: 1) 'SRR636854' was downloaded successfully
+2. Converting SRA to FASTQ ...
+Analysis complete for SRR636854_1.fastq
+Analysis complete for SRR636854_2.fastq
+Analysis complete for SRR636854_R1.fastq.gz
+Analysis complete for SRR636854_R2.fastq.gz
+wrote gene-level estimates for 34647 genes to quant.genes.sf
+Saved: /project/stuckert/abmathe4/BIOINFORMATICS_PROJECT/results/cat_rep1_TP53.tsv
+Completed cat_rep1 (SRR636854) successfully.
+Temporary files cleaned up.
