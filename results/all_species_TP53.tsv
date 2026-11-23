@@ -1,0 +1,11 @@
+sample	species	Name	gene_symbol	TPM	NumReads
+cat_rep1	cat	TP53	TP53	10.695723	140.278
+cow_rep1	cow	TP53	TP53	20.909297	282.771
+dog_rep1	dog	TP53	TP53	23.729709	281.364
+goat_rep1	goat	TP53	TP53	27.95939	485.001
+g-pig_rep1	g-pig	Tp53	Tp53	21.752024	569.051
+horse_rep1	horse	TP53	TP53	27.241254	584.209
+mouse_rep1	mouse	ENSMUSG00000059552	Trp53	12.357519	173.642
+pig_rep1	pig	TP53	TP53	12.113743	135.0
+rabbit_rep1	rabbit	TP53	TP53	20.400756	309.035
+rat_rep1	rat	Tp53	Tp53	30.044732	487.45

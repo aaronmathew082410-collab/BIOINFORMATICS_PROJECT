@@ -1,0 +1,18 @@
+1. Downloading SRR636846 ...
+2026-11-23T06:45:55 prefetch.3.4.1: 1) Resolving 'SRR636846'...
+2026-11-23T06:45:56 prefetch.3.4.1: Current preference is set to retrieve SRA Normalized Format files with full base quality scores
+2026-11-23T06:45:56 prefetch.3.4.1: 1) Downloading 'SRR636846'...
+2026-11-23T06:45:56 prefetch.3.4.1:  SRA Normalized Format file is being retrieved
+2026-11-23T06:45:56 prefetch.3.4.1:  Downloading via HTTPS...
+2026-11-23T06:46:47 prefetch.3.4.1:  HTTPS download succeed
+2026-11-23T06:46:51 prefetch.3.4.1:  'SRR636846' is valid: 2148288093 bytes were streamed from 2148280016
+2026-11-23T06:46:51 prefetch.3.4.1: 1) 'SRR636846' was downloaded successfully
+2. Converting SRA to FASTQ ...
+Analysis complete for SRR636846_1.fastq
+Analysis complete for SRR636846_2.fastq
+Analysis complete for SRR636846_R1.fastq.gz
+Analysis complete for SRR636846_R2.fastq.gz
+wrote gene-level estimates for 31215 genes to quant.genes.sf
+Saved: /project/stuckert/abmathe4/BIOINFORMATICS_PROJECT/results/g-pig_rep1_TP53.tsv
+Completed g-pig_rep1 (SRR636846) successfully.
+Temporary files cleaned up.
